@@ -5,10 +5,10 @@ const articles = (await getCollection('articles')).sort((a,b)=>b.data.date.value
 // LATEST VIDEOS ROW: newest first. id = the part of the YouTube link after /shorts/ or youtu.be/
 // short: true for YouTube Shorts (vertical), false for normal videos. title is optional.
 const latestVideos = [
+  { id: '6Y2lTsYEInc', title: '', short: true },
   { id: '7x0lJ2NH8Fs', title: 'The System Is Broken: Terrifying Numbers Coming From Canada', short: false },
   { id: 'yLwX6V-VwyI', title: 'Bill Gates on a big cyberattack', short: false },
   { id: 'AJM5CSqEQlo', title: 'Digital ID interview clip', short: false },
-  { id: 'FAKuijpbwGM', title: 'Whitney Webb on a Possible Bank Hack', short: true },
 ];
 ---
 <Base title="The Crypto Realm | The Future Is Decentralized">
