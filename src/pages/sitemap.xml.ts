@@ -2,12 +2,12 @@ import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
 
 // If you ever move to your own domain, change this one line.
-const SITE = 'https://thecryptorealm.pages.dev';
+const SITE = 'https://thecryptorealm.com';
 
 export const GET: APIRoute = async () => {
   const articles = await getCollection('articles');
 
-  const pages = ['/', '/start/', '/about/', '/trade/', '/nfts/', '/disclaimer/', '/privacy/', '/articles/'];
+  const pages = ['/', '/start/', '/about/', '/trade/', '/shop/', '/terms/', '/nfts/', '/disclaimer/', '/privacy/', '/articles/'];
 
   const pageUrls = pages.map((path) => `  <url><loc>${SITE}${path}</loc></url>`);
 
