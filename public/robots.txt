@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thecryptorealm.pages.dev/sitemap.xml
+Sitemap: https://thecryptorealm.com/sitemap.xml

@@ -2,13 +2,13 @@ import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
 
 // If you ever move to your own domain, change this one line.
-const SITE = 'https://thecryptorealm.pages.dev';
+const SITE = 'https://thecryptorealm.com';
 
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export const GET: APIRoute = async () => {
-  const articles = (await getCollection('articles'))
+  const articles = (await getCollection('articles', ({ data }) => !data.draft))
     .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
     .slice(0, 20);
 

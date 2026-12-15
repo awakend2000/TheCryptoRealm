@@ -6,7 +6,7 @@ const latest = (await getCollection('articles'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 3);
 ---
-<Base title="Page not found | The Crypto Realm" description="That page can’t be found.">
+<Base title="Page not found | The Crypto Realm" description="That page can’t be found." noindex>
   <section class="container page-title">
     <div class="eyebrow">ERROR 404</div>
     <h1>That page can’t be found</h1>
