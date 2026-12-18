@@ -23,6 +23,8 @@ Your bank takes your deposits, lends them out, and keeps most of the interest. T
 
 No branch. No account application. No one deciding whether your opinions are acceptable before you're allowed to save. Just code, a wallet and you. Here's how it works, what it pays right now, and what can go wrong.
 
+*Want the full beginner's walkthrough? Get our PDF guide [DeFi Made Simple on Gumroad](https://thecryptorealm.gumroad.com/l/kntxe).*
+
 ## What DeFi actually is
 
 DeFi is banking-style services, like saving, lending, borrowing and trading, that run on a blockchain instead of inside a bank. The rules are written in code called smart contracts. They run the same way for everyone, 24 hours a day, and anyone can read them.
@@ -110,9 +112,15 @@ From there, send a small test amount to your wallet, find the app's real link th
 
 ## Want the full step-by-step guide?
 
-Our new PDF, [DeFi Made Simple](/shop#defi-made-simple), walks you through all of this in plain English. It covers your starter kit, the top 25 DeFi apps, real rates, your first deposit step by step, a safety checklist, and a Jargon Buster with 55-plus terms explained simply.
+Our new PDF, **DeFi Made Simple: The Beginner's Guide to Decentralized Finance**, walks you through all of this in plain English. It covers your starter kit, the top 25 DeFi apps, real rates, your first deposit step by step, a safety checklist, and a Jargon Buster with 55-plus terms explained simply.
 
-New to wallets? Start with [Own Your Keys](/shop#own-your-keys), our self-custody starter kit. Both are $9.99 and download instantly from our [shop](/shop).
+**[Get DeFi Made Simple on Gumroad ($9.99, instant PDF)](https://thecryptorealm.gumroad.com/l/kntxe)**
+
+New to wallets? Start with **Own Your Keys: The Beginner's Self-Custody Starter Kit**. It shows you how to set up a wallet, protect your recovery phrase and make your first safe transfer, with four printable worksheets.
+
+**[Get Own Your Keys on Gumroad ($9.99, instant PDF)](https://thecryptorealm.gumroad.com/l/ibarog)**
+
+You can see both guides side by side in our [shop](/shop).
 
 The banks won't teach you how to stop needing them. That part is up to you.
 
