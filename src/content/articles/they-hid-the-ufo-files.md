@@ -97,6 +97,8 @@ If you think your government would never do something like this, look at what it
 
 **Tuskegee.** Starting in 1932, the U.S. Public Health Service studied hundreds of Black men with syphilis without telling them the truth. They were told they were being treated for "bad blood." When penicillin became the standard cure, they weren't offered it. It went on for 40 years, until the press exposed it in 1972.
 
+**Operation Northwoods.** In 1962, the Joint Chiefs of Staff, the top generals in the U.S. military, sent the Secretary of Defense a memo full of ideas for faking attacks to justify a war with Cuba. One line reads, "We could blow up a US ship in Guantanamo Bay and blame Cuba." Another suggests a fake "Communist Cuban terror campaign" in Miami. It was never carried out. But they wrote it down, and their chairman signed it.
+
 **COINTELPRO.** The FBI spied on and tried to discredit Americans it saw as a threat. It secretly sent Martin Luther King Jr. an anonymous letter and tape that his team read as pushing him to take his own life.
 
 **The CIA and the press.** In 1976, a Senate committee reported that the CIA had secret relationships with about 50 American journalists or media employees. So when the news tells you what's too crazy to believe, it's fair to ask who's talking.
@@ -133,6 +135,7 @@ You don't have to agree with me. Just don't let anybody embarrass you out of ask
 - [MLQ.ai: Pentagon releases 81 UAP files in ninth batch](https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/) (Dec. 11, 2026)
 - [CDC: The Untreated Syphilis Study at Tuskegee Timeline](https://www.cdc.gov/tuskegee/about/timeline.html)
 - [U.S. Senate: 1977 hearing on Project MKULTRA](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-95mkultra.pdf)
+- [National Security Archive: the Joint Chiefs' Northwoods memo, March 13, 1962](https://nsarchive2.gwu.edu/news/20010430/northwoods.pdf)
 - [Stanford King Institute: the FBI and Martin Luther King Jr.](https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi)
 - [Church Committee report, 1976: the CIA and American journalists](https://www.cia.gov/readingroom/docs/CIA-RDP10S01820R000300540001-0.pdf)
 - [Wikipedia: Asch conformity experiments](https://en.wikipedia.org/wiki/Asch_conformity_experiments)
