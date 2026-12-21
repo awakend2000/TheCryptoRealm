@@ -1,7 +1,8 @@
 ---
-// Email signup. Uses Gumroad's free "follow" feature: people who sign up become followers of
-// thecryptorealm on Gumroad, and you email them from Gumroad (Emails > New email > Followers).
-const SELLER_ID = '6534349693449';
+// Email signup through Kit (kit.com). People who sign up land in Kit > Subscribers.
+// To email them: Kit > Send > Broadcasts > New broadcast.
+// KIT_FORM_ID is the number in the form's editor link: app.kit.com/forms/designers/<number>/edit
+const KIT_FORM_ID = '10365282';
 const { compact = false } = Astro.props;
 ---
 <section class={`signup${compact ? ' compact' : ''}`} aria-labelledby="signup-title">
@@ -10,10 +11,9 @@ const { compact = false } = Astro.props;
     <h2 id="signup-title">Don't let the algorithm decide what you see.</h2>
     <p>Get new articles, videos and the stories the mainstream skips, straight to your inbox. No spam. Unsubscribe any time.</p>
   </div>
-  <form class="signup-form" action="https://app.gumroad.com/follow_from_embed_form" method="post" target="_blank">
-    <input type="hidden" name="seller_id" value={SELLER_ID} />
+  <form class="signup-form" action={`https://app.convertkit.com/forms/${KIT_FORM_ID}/subscriptions`} method="post" target="_blank">
     <label class="sr-only" for={`signup-email-${compact ? 'c' : 'f'}`}>Email address</label>
-    <input id={`signup-email-${compact ? 'c' : 'f'}`} type="email" name="email" placeholder="Your email address" required autocomplete="email" />
+    <input id={`signup-email-${compact ? 'c' : 'f'}`} type="email" name="email_address" placeholder="Your email address" required autocomplete="email" />
     <button class="btn btn-primary" type="submit">SUBSCRIBE FREE</button>
   </form>
 </section>
