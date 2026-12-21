@@ -5,15 +5,15 @@ import { topics, articleImage } from '../data/topics';
 const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a,b)=>b.data.date.valueOf()-a.data.date.valueOf()).slice(0,3);
 // FEATURED VIDEO (Video Spotlight): the newest video. id = the part of the YouTube link after /shorts/ or youtu.be/
 // short: true for a YouTube Short (vertical player), false for a normal wide video.
-const spotlight = { id: 'yDqlKoPCGHk', short: false };
+const spotlight = { id: '1STkPpcPN1Q', short: false };
 // LATEST VIDEOS ROW: newest first. id = the part of the YouTube link after /shorts/ or youtu.be/
 // short: true for YouTube Shorts (vertical), false for normal videos. title is optional.
 const latestVideos = [
+  { id: '1STkPpcPN1Q', title: 'Canada Bank Cyberattack Warning: Insurance Pays $0', short: false },
   { id: 'yDqlKoPCGHk', title: 'CBDC Dystopia: A Day in the Life Under a Central Bank Digital Currency', short: false },
   { id: '6Y2lTsYEInc', title: '2 Years In Jail For Liking Oil and Gas', short: true },
   { id: '7x0lJ2NH8Fs', title: 'The System Is Broken: Terrifying Numbers Coming From Canada', short: false },
   { id: 'yLwX6V-VwyI', title: 'Bill Gates on a big cyberattack', short: false },
-  { id: 'AJM5CSqEQlo', title: 'Digital ID interview clip', short: false },
 ];
 // MERCH STRIP near the top of the homepage: 3 designs. img = a file in public/images/merch/.
 const stripMerch = [
