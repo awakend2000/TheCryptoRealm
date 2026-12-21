@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { topics, articleImage } from '../../data/topics';
+export async function getStaticPaths(){ return topics.map(t => ({ params: { slug: t.slug }, props: { topic: t } })); }
+const { topic } = Astro.props;
+const articles = (await getCollection('articles', ({ data }) => !data.draft && data.topics.includes(topic.slug)))
+  .sort((a,b)=>b.data.date.valueOf()-a.data.date.valueOf());
+const SITE = 'https://thecryptorealm.com';
+const schema = {
+  '@type': 'CollectionPage',
+  name: topic.title,
+  description: topic.blurb,
+  url: `${SITE}/topics/${topic.slug}/`,
+  isPartOf: { '@id': SITE + '/#website' },
+  mainEntity: { '@type': 'ItemList', itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/articles/${a.id}/` })) },
+};
+---
+<Base title={`${topic.title} | The Crypto Realm`} description={`${topic.blurb} Articles and videos from The Crypto Realm, with sources.`} schema={schema}>
+<section class="container page-title"><div class="eyebrow"><a href="/topics/">TOPICS</a> · {topic.icon} {topic.name}</div><h1>{topic.title}</h1><p class="subtle" style="max-width:720px">{topic.blurb}</p></section>
+<section class="container section">
+  {articles.length > 0
+    ? <div class="article-grid">{articles.map(a => { const img = articleImage(a.data); return <a href={`/articles/${a.id}/`} class="card">{img && <img class="card-img" src={img} alt="" loading="lazy"/>}<div class="article-item"><div class="date">{a.data.date.toLocaleDateString('en-US',{dateStyle:'medium'})}</div><h3>{a.data.title}</h3><p>{a.data.description}</p><span class="textlink">READ ARTICLE ↗</span></div></a>; })}</div>
+    : <p class="subtle">New articles on this topic are on the way. In the meantime, <a class="textlink" href="/articles">read the latest articles</a> or <a class="textlink" href="https://www.youtube.com/@TheCryptoRealm.Decentralized" target="_blank" rel="noopener">watch on YouTube</a>.</p>}
+  <p style="margin-top:40px"><a class="textlink" href="/topics/">← ALL TOPICS</a></p>
+</section>
+</Base>

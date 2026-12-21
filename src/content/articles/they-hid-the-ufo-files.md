@@ -2,6 +2,8 @@
 title: "They Hid the UFO Files for Decades. What Else Are They Hiding?"
 description: "For years, asking about UFOs got you laughed at. Now the Pentagon posts the files online. Here's why I think the laughing was the plan."
 date: 2026-12-18
+video: "3xTTF9pa2-E"
+topics: [cover-ups]
 ---
 
 <figure style="margin:32px 0">

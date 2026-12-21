@@ -2,6 +2,7 @@
 title: "Bitcoin Slides to $76,000 as the AI Trade Cracks"
 description: "Wall Street's worst day since April 2025 dragged bitcoin and crypto lower. Here's what happened, why analysts say it happened, and what it shows about leverage."
 date: 2026-11-06
+topics: [bitcoin]
 ---
 
 Stocks had a brutal Thursday, and crypto went down with them. Bitcoin slipped about 5% to just under $76,000 as a sell-off in AI-linked stocks swept through the markets, wiping out the bounce that followed the U.S. midterm elections.

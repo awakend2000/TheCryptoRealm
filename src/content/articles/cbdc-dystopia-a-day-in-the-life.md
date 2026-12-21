@@ -2,6 +2,8 @@
 title: "CBDC Dystopia: A Day in the Life Under Programmable Money"
 description: "What would one ordinary day look like if every dollar you had was digital, tracked and programmable by the central bank? Watch the short film, then look at what they've already told us."
 date: 2026-12-20
+video: "yDqlKoPCGHk"
+topics: [cbdc, power]
 ---
 
 <figure style="margin:32px 0">

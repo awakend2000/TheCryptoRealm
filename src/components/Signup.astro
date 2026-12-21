@@ -1,0 +1,31 @@
+---
+// Email signup. Uses Gumroad's free "follow" feature: people who sign up become followers of
+// thecryptorealm on Gumroad, and you email them from Gumroad (Emails > New email > Followers).
+const SELLER_ID = '6534349693449';
+const { compact = false } = Astro.props;
+---
+<section class={`signup${compact ? ' compact' : ''}`} aria-labelledby="signup-title">
+  <div class="signup-copy">
+    <div class="eyebrow">JOIN THE REALM</div>
+    <h2 id="signup-title">Don't let the algorithm decide what you see.</h2>
+    <p>Get new articles, videos and the stories the mainstream skips, straight to your inbox. No spam. Unsubscribe any time.</p>
+  </div>
+  <form class="signup-form" action="https://app.gumroad.com/follow_from_embed_form" method="post" target="_blank">
+    <input type="hidden" name="seller_id" value={SELLER_ID} />
+    <label class="sr-only" for={`signup-email-${compact ? 'c' : 'f'}`}>Email address</label>
+    <input id={`signup-email-${compact ? 'c' : 'f'}`} type="email" name="email" placeholder="Your email address" required autocomplete="email" />
+    <button class="btn btn-primary" type="submit">SUBSCRIBE FREE</button>
+  </form>
+</section>
+<style>
+.signup{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;border:1px solid #4b3d2a;border-radius:20px;padding:40px 48px;background:radial-gradient(circle at 85% 40%,#6f501a44,transparent 45%),linear-gradient(110deg,#1c2a3d,#0d1422)}
+.signup h2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:10px 0 12px}
+.signup p{color:#aab7ca;line-height:1.7;margin:0}
+.signup-form{display:flex;gap:10px;flex-wrap:wrap}
+.signup-form input[type=email]{flex:1 1 220px;min-width:0;padding:15px 16px;border-radius:8px;border:1px solid #4a5a73;background:#0b1220;color:#fff;font:inherit;font-size:15px}
+.signup-form input[type=email]:focus{outline:2px solid #f5b638;outline-offset:1px;border-color:#f5b638}
+.signup-form .btn{border:0;cursor:pointer}
+.signup.compact{grid-template-columns:1fr;gap:20px;padding:30px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+@media(max-width:800px){.signup{grid-template-columns:1fr;padding:28px;gap:20px}}
+</style>

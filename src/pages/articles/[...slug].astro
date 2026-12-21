@@ -1,23 +1,37 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
-export async function getStaticPaths(){ const articles = await getCollection('articles', ({ data }) => !data.draft); return articles.map(a=>({params:{slug:a.id},props:{article:a}})); }
-const { article } = Astro.props;
+import { getTopic, articleImage } from '../../data/topics';
+export async function getStaticPaths(){ const articles = await getCollection('articles', ({ data }) => !data.draft); return articles.map(a=>({params:{slug:a.id},props:{article:a,all:articles}})); }
+const { article, all } = Astro.props;
 const { Content } = await render(article);
 const SITE = 'https://thecryptorealm.com';
 const url = `${SITE}/articles/${article.id}/`;
 const published = article.data.date.toISOString();
+const modified = (article.data.updated ?? article.data.date).toISOString();
+const image = articleImage(article.data);
+const topicList = article.data.topics.map(getTopic).filter(Boolean);
+// Related: other articles sharing a topic, most shared topics first, then newest.
+const related = all
+  .filter(a => a.id !== article.id)
+  .map(a => ({ a, score: a.data.topics.filter(t => article.data.topics.includes(t)).length }))
+  .filter(x => x.score > 0)
+  .sort((x, y) => y.score - x.score || y.a.data.date.valueOf() - x.a.data.date.valueOf())
+  .slice(0, 3)
+  .map(x => x.a);
 const schema = {
   '@type': 'NewsArticle',
   headline: article.data.title,
   description: article.data.description,
   datePublished: published,
-  dateModified: published,
+  dateModified: modified,
   url,
   mainEntityOfPage: url,
-  image: [SITE + '/og-image.jpg'],
+  image: [image ? (image.startsWith('http') ? image : SITE + image) : SITE + '/og-image.jpg'],
   author: { '@type': 'Organization', name: article.data.author, url: SITE + '/' },
   publisher: { '@id': SITE + '/#org' },
+  ...(topicList.length ? { keywords: topicList.map(t => t!.name).join(', ') } : {}),
 };
+const fmt = (d: Date) => d.toLocaleDateString('en-US',{dateStyle:'long'});
 ---
-<Base title={`${article.data.title} | The Crypto Realm`} description={article.data.description} type="article" published={published} schema={schema}><section class="container page-title"><div class="eyebrow">THE REALM REPORT · {article.data.date.toLocaleDateString('en-US',{dateStyle:'long'})}</div><h1>{article.data.title}</h1><p class="subtle">{article.data.description}</p></section><section class="container section"><article class="article-body"><Content/></article><p style="margin-top:50px"><a class="textlink" href="/articles">← ALL ARTICLES</a></p></section></Base>
+<Base title={`${article.data.title} | The Crypto Realm`} description={article.data.description} type="article" published={published} modified={article.data.updated ? modified : undefined} image={image} schema={schema}><section class="container page-title"><div class="eyebrow">THE REALM REPORT · {fmt(article.data.date)}{article.data.updated && <> · UPDATED {fmt(article.data.updated)}</>}</div><h1>{article.data.title}</h1><p class="subtle">{article.data.description}</p>{topicList.length > 0 && <div class="topic-chips">{topicList.map(t => <a class="chip" href={`/topics/${t!.slug}/`}>{t!.icon} {t!.name}</a>)}</div>}</section><section class="container section"><article class="article-body"><Content/></article>{related.length > 0 && <div class="related"><div class="eyebrow">KEEP READING</div><h2>More on this topic</h2><div class="article-grid">{related.map(a => <a href={`/articles/${a.id}/`} class="card article-item"><div class="date">{a.data.date.toLocaleDateString('en-US',{dateStyle:'medium'})}</div><h3>{a.data.title}</h3><p>{a.data.description}</p><span class="textlink">READ ARTICLE ↗</span></a>)}</div></div>}<p style="margin-top:50px"><a class="textlink" href="/articles">← ALL ARTICLES</a></p></section></Base>

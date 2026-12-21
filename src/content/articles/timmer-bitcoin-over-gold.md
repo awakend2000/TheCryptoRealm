@@ -2,6 +2,7 @@
 title: "Why Fidelity's Timmer Still Prefers Bitcoin Over Gold"
 description: "Gold and bitcoin both sold off with stocks this week. Here's what Fidelity's macro chief said, what the jobs report did to rate expectations, and what the numbers show."
 date: 2026-11-07
+topics: [bitcoin]
 ---
 
 <figure style="margin:32px 0">

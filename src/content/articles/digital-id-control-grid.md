@@ -2,6 +2,8 @@
 title: "Digital ID: What the Warnings Get Right, and What Has Changed"
 description: "A guest warns that digital ID is the on-ramp to a 'control grid.' We separate what is documented from what is prediction, including the UK's decision to scrap its scheme."
 date: 2026-11-08
+video: "AJM5CSqEQlo"
+topics: [digital-id, power]
 ---
 
 <figure style="margin:32px 0">

@@ -2,6 +2,8 @@
 title: "Bill Gates on a Big Cyberattack: What He Said and What It Means"
 description: "Gates told CBS a big cyberattack could make people take AI warnings seriously. We separate his words from the claims built around them, and check Event 201, Cyber Polygon and the 72-hour kits."
 date: 2026-11-11
+video: "yLwX6V-VwyI"
+topics: [power, cbdc]
 ---
 
 <figure style="margin:32px 0">

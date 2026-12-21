@@ -2,6 +2,7 @@
 title: "DeFi Explained: How to Be Your Own Bank (and What It Really Pays)"
 description: "Decentralized finance lets you save, lend and earn without a bank in the middle. Here's how it works, what the biggest pools pay right now according to DeFi Llama, and the risks to know first."
 date: 2026-12-17
+topics: [self-custody, bitcoin]
 ---
 
 <figure style="margin:32px 0">

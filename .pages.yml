@@ -1,19 +1,48 @@
-media: public/images
+media:
+  input: public/images
+  output: /images
 content:
   - name: articles
     label: Articles
     type: collection
     path: src/content/articles
+    view:
+      fields: [title, date, draft]
     fields:
       - name: title
         label: Title
         type: string
+        required: true
       - name: description
         label: Description
         type: text
+        required: true
       - name: date
-        label: Date
+        label: Publication date
         type: date
+        required: true
+      - name: updated
+        label: Last updated (optional)
+        type: date
+      - name: author
+        label: Author
+        type: string
+      - name: draft
+        label: Draft (hide from website)
+        type: boolean
+        default: false
+      - name: image
+        label: Share image (optional, 1200x630 works best)
+        type: image
+      - name: video
+        label: YouTube video ID (optional, the part after watch?v= or /shorts/)
+        type: string
+      - name: topics
+        label: Topics
+        type: select
+        options:
+          multiple: true
+          values: [bitcoin, self-custody, cbdc, digital-id, cover-ups, power]
       - name: body
-        label: Body
+        label: Article body
         type: rich-text
