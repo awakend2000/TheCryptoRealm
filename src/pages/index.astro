@@ -3,13 +3,13 @@ import Base from '../layouts/Base.astro';
 import { topics } from '../data/topics';
 // FEATURED VIDEO (Video Spotlight): the newest video. id = the part of the YouTube link after /shorts/ or youtu.be/
 // short: true for a YouTube Short (vertical player), false for a normal wide video.
-const spotlight = { id: '1STkPpcPN1Q', short: false };
+const spotlight = { id: 'a7wUUG47D3o', short: false };
 // LATEST VIDEOS ROW: the videos BEFORE the spotlight one, newest first (the spotlight video is never repeated here). Only the first 3 are shown. id = the part of the YouTube link after /shorts/ or youtu.be/
 // short: true for YouTube Shorts (vertical), false for normal videos. title is optional.
 const latestVideos = [
+  { id: '1STkPpcPN1Q', title: 'Canada Bank Cyberattack Warning: Insurance Pays $0', short: false },
   { id: 'yDqlKoPCGHk', title: 'CBDC Dystopia: A Day in the Life Under a Central Bank Digital Currency', short: false },
   { id: '6Y2lTsYEInc', title: '2 Years In Jail For Liking Oil and Gas', short: true },
-  { id: '7x0lJ2NH8Fs', title: 'The System Is Broken: Terrifying Numbers Coming From Canada', short: false },
 ];
 // MERCH STRIP near the top of the homepage: 3 designs. img = a file in public/images/merch/.
 const stripMerch = [
