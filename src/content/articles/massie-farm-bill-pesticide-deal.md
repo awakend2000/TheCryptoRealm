@@ -2,6 +2,7 @@
 title: "Massie Exposes Farm Bill Pesticide Deal: Review Delayed to 2031"
 description: "The farm bill gives the EPA until 2031 to finish overdue safety reviews on weed killers like glyphosate, atrazine and paraquat. Thomas Massie says it was traded for food stamps. Here's what checks out."
 date: 2026-12-23
+updated: 2026-12-23
 video: "a7wUUG47D3o"
 topics: [power]
 ---
@@ -119,7 +120,7 @@ Some lawmakers are pushing too. Reps. Mike Haridopolos, Anna Paulina Luna and Ch
 
 Good. Hold them to it. Because if they miss it now, the legal deadline isn't until 2031.
 
-President Trump was scheduled to sign the bill at Mar-a-Lago on Wednesday, December 23, at 4 p.m. Eastern.
+**Update, December 23:** President Trump signed the bill into law at Mar-a-Lago on Wednesday. Right after, he signed an executive order aimed at food stamp fraud. So the 2031 deadline is now the law.
 
 ## My take (opinion)
 
@@ -155,4 +156,4 @@ Did you know about this deal before today?
 - [NPR: Supreme Court backs Monsanto](https://www.npr.org/2026/06/25/g-s1-120233/supreme-court-monsanto-roundup-decision) (June 25, 2026)
 - [Holland & Knight: What the Monsanto v. Durnell ruling covers](https://www.hklaw.com/en/insights/publications/2026/06/supreme-court-fifra-preempts-state-failure-to-warn-claims-contrary) (June 2026)
 - [WCPO: Ed Gallrein defeats Thomas Massie](https://www.wcpo.com/news/government/elections-local/trump-backed-ed-gallrein-defeats-thomas-massie-in-most-expensive-us-house-primary-in-history) (May 2026)
-- [Nacionale: Has Trump signed the farm bill?](https://www.nacionale.com/en/articles/has-trump-signed-farm-bill-when-signing-mar-a-lago-what-changes-snap-e15-beef-labels) (Dec. 2026)
+- [Brownfield Ag News: President Trump signs 2026 farm bill into law](https://brownfieldagnews.com/news/president-trump-signs-2026-farm-bill-into-law-expands-support-for-u-s-farmers-and-ranchers) (Dec. 23, 2026)
