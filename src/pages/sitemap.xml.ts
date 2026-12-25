@@ -8,7 +8,7 @@ const SITE = 'https://thecryptorealm.com';
 export const GET: APIRoute = async () => {
   const articles = await getCollection('articles', ({ data }) => !data.draft);
 
-  const pages = ['/', '/start/', '/about/', '/trade/', '/shop/', '/terms/', '/nfts/', '/disclaimer/', '/privacy/', '/articles/', '/topics/', ...topics.map((t) => `/topics/${t.slug}/`)];
+  const pages = ['/', '/start/', '/about/', '/trade/', '/shop/', '/terms/', '/nfts/', '/disclaimer/', '/privacy/', '/articles/', '/topics/', '/proven/', ...topics.map((t) => `/topics/${t.slug}/`)];
 
   const pageUrls = pages.map((path) => `  <url><loc>${SITE}${path}</loc></url>`);
 

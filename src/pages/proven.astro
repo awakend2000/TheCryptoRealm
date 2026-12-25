@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import { proven } from '../data/proven';
+const SITE = 'https://thecryptorealm.com';
+const schema = {
+  '@type': 'ItemList',
+  name: 'Conspiracy theories that turned out to be true',
+  itemListElement: proven.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${SITE}/proven/#${p.slug}` })),
+};
+---
+<Base title="Conspiracy Theories That Turned Out to Be True (With the Documents) | The Crypto Realm" description="MKUltra, COINTELPRO, Operation Northwoods, Gulf of Tonkin, Tuskegee and NSA mass surveillance: conspiracy theories confirmed by declassified files and court rulings, with every source linked." schema={schema}>
+  <section class="container page-title proven-head">
+    <div class="eyebrow">THE PROVEN FILES</div>
+    <h1>Conspiracy theories that turned out to be <span>true</span></h1>
+    <p class="subtle">Each of these was dismissed as paranoia. Each one is now confirmed by the government’s own files or a court ruling. Don’t take our word for it: every file links to the original record.</p>
+    <p class="verify">DON’T TRUST. VERIFY.</p>
+  </section>
+
+  <section class="container proven-list">
+    {proven.map((p, i) => (
+      <article class="pfile" id={p.slug}>
+        <div class="pfile-tab">FILE {String(i + 1).padStart(2, '0')} · {p.years}</div>
+        <span class="stamp">CONFIRMED</span>
+        <h2>{p.name}</h2>
+        <div class="pfile-grid">
+          <div><div class="plabel">WHAT THEY CALLED A CONSPIRACY</div><p class="pclaim">“{p.claim}”</p></div>
+          <div><div class="plabel">WHAT THE RECORD SHOWS</div><p>{p.found}</p></div>
+        </div>
+        <a class="psource" href={p.source.url} target="_blank" rel="noopener">READ THE SOURCE: {p.source.label} ↗</a>
+      </article>
+    ))}
+  </section>
+
+  <section class="container section">
+    <div class="proven-cta">
+      <div>
+        <div class="eyebrow">WHY THIS MATTERS</div>
+        <h2>If they did it then, ask what they’re doing now.</h2>
+        <p class="subtle">CBDCs, digital ID and bank “bail-in” rules are being built today. We dig into the documents behind them, and show you how to hold money no one can freeze.</p>
+      </div>
+      <div class="proven-cta-btns">
+        <a class="btn btn-primary" href="/topics/cover-ups/">COVER-UPS &amp; WHISTLEBLOWERS ↗</a>
+        <a class="btn btn-outline" href="/start">BE YOUR OWN BANK →</a>
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+.proven-head h1 span{color:var(--gold)}
+.verify{display:inline-block;margin-top:8px;font:700 13px/1 ui-monospace,'Courier New',monospace;letter-spacing:.25em;color:#e5484d;border:2px solid #e5484d;padding:9px 14px;border-radius:4px;transform:rotate(-1.5deg)}
+.proven-list{display:grid;gap:22px;padding-bottom:20px}
+.pfile{position:relative;padding:30px 32px 26px;border:1px solid #3a3222;border-radius:4px 16px 16px 16px;background:linear-gradient(160deg,#1a1912,#10141d 55%);scroll-margin-top:110px}
+.pfile-tab{display:inline-block;font:700 11px/1 ui-monospace,'Courier New',monospace;letter-spacing:.18em;color:#c9b27a;margin-bottom:12px}
+.pfile h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 18px}
+.stamp{position:absolute;top:22px;right:24px;font:800 13px/1 ui-monospace,'Courier New',monospace;letter-spacing:.2em;color:#e5484d;border:2px solid #e5484d;padding:7px 10px;border-radius:4px;transform:rotate(6deg);opacity:.9}
+.pfile-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px}
+.plabel{font-size:11px;font-weight:700;letter-spacing:.16em;color:#8a98ad;margin-bottom:8px}
+.pfile p{color:#d1daea;line-height:1.75;margin:0}
+.pclaim{font-family:'Space Grotesk',sans-serif;font-size:19px;color:#fff!important}
+.psource{display:inline-block;margin-top:20px;color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.03em}
+.psource:hover{text-decoration:underline}
+.proven-cta{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center;padding:34px 36px;border:1px solid #4b3d2a;border-radius:18px;background:radial-gradient(circle at 85% 50%,#6f501a44,transparent 45%),linear-gradient(110deg,#1c2a3d,#0d1422)}
+.proven-cta h2{margin:8px 0 10px}
+.proven-cta-btns{display:grid;gap:12px}
+@media(max-width:760px){.pfile{padding:26px 20px 22px}.pfile-grid,.proven-cta{grid-template-columns:1fr;gap:16px}.stamp{position:static;display:inline-block;margin-bottom:12px}.proven-cta{padding:26px 22px}}
+</style>
